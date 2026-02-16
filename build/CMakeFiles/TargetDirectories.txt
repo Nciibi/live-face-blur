@@ -1,0 +1,3 @@
+/home/tyrel/Desktop/deepfaker/build/CMakeFiles/LiveFaceAnonymizer.dir
+/home/tyrel/Desktop/deepfaker/build/CMakeFiles/edit_cache.dir
+/home/tyrel/Desktop/deepfaker/build/CMakeFiles/rebuild_cache.dir
